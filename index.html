@@ -49,12 +49,13 @@
       </p>
 
       <!-- ===== 課題箇条書き: 差し替え・追加可 ===== -->
+      <!-- SP表示: hero-pain-sp-hide クラスの項目は768px以下で非表示 -->
       <ul class="hero-pain">
         <li>昇給や給与の理由を、明確に説明しづらい</li>
         <li>評価制度はあるが、現場では形骸化している</li>
-        <li>理念を掲げていても、日々の判断や行動に落ちていない</li>
+        <li class="hero-pain-sp-hide">理念を掲げていても、日々の判断や行動に落ちていない</li>
         <li>評価が人材育成や定着につながっていない</li>
-        <li>事業承継後、今の制度のままでよいか不安がある</li>
+        <li class="hero-pain-sp-hide">事業承継後、今の制度のままでよいか不安がある</li>
       </ul>
 
       <div class="hero-cta-wrap">
@@ -115,25 +116,30 @@
           制度が分断している
         </p>
         <!-- ===== 左側ノード: テキスト差し替え可 ===== -->
+        <!-- .node-sub--pc: PCのみ表示 / .node-sub--sp: SPのみ表示 -->
         <div class="disconnected-nodes">
           <div class="diagram-node diagram-node--muted">
             <span class="node-main">理念</span>
-            <span class="node-sub">言葉だけで終わる</span>
+            <span class="node-sub node-sub--pc">言葉だけで終わる</span>
+            <span class="node-sub node-sub--sp">浸透しない</span>
           </div>
           <div class="diagram-node diagram-node--muted node--shift">
             <span class="node-main">評価</span>
-            <span class="node-sub">運用されない</span>
+            <span class="node-sub node-sub--pc">運用されない</span>
+            <span class="node-sub node-sub--sp">形骸化</span>
           </div>
           <div class="diagram-node diagram-node--muted">
             <span class="node-main">給与</span>
-            <span class="node-sub">説明責任が弱い</span>
+            <span class="node-sub node-sub--pc">説明責任が弱い</span>
+            <span class="node-sub node-sub--sp">説明しづらい</span>
           </div>
           <div class="diagram-node diagram-node--muted node--shift">
             <span class="node-main">育成</span>
-            <span class="node-sub">成長につながらない</span>
+            <span class="node-sub node-sub--pc">成長につながらない</span>
+            <span class="node-sub node-sub--sp">育成されない</span>
           </div>
         </div>
-        <p class="state-result state-result--before">制度はあるが、機能しない</p>
+        <p class="state-result state-result--before">制度はあるが、納得感と運用が伴わない</p>
       </div>
 
       <!-- 中央：矢印（PC: →  SP: ↓） -->
@@ -341,7 +347,7 @@
         </div>
       </div>
       <p class="cycle-return-label" aria-hidden="true">↺ この循環が組織を強くする</p>
-      <p class="cycle-footnote">理念・行動・評価・処遇・育成が循環してはじめて、制度は"機能する仕組み"になります。</p>
+      <p class="cycle-footnote">理念・評価・給与・育成が循環してはじめて、制度は機能します。</p>
     </div>
 
     <!-- ===== 補足文: 差し替えポイント ===== -->
@@ -371,13 +377,13 @@
         </p>
         <!-- ===== 左側リスト: テキスト差し替え可 ===== -->
         <ul class="comparison-list comparison-list--before">
-          <li>評価表だけを整備</li>
-          <li>査定のためだけに運用</li>
-          <li>理念とつながっていない</li>
-          <li>給与との連動が弱い</li>
-          <li>現場に定着しない</li>
+          <li>評価表はあるが、運用されない</li>
+          <li>昇給や給与の説明がしづらい</li>
+          <li>理念が日々の判断基準にならない</li>
+          <li>管理職ごとに評価がぶれる</li>
+          <li>制度が育成や定着につながらない</li>
         </ul>
-        <p class="comparison-result comparison-result--before">制度はあるが、機能しない</p>
+        <p class="comparison-result comparison-result--before">制度はあるが、納得感と運用が伴わない</p>
       </div>
 
       <!-- 比較区切り -->
@@ -468,62 +474,48 @@
         <span class="proof-label">人事制度支援の経験</span>
       </div>
       <div class="proof-stat">
-        <span class="proof-num">20〜<small>名〜</small></span>
+        <span class="proof-num">20<small>〜200名</small></span>
         <span class="proof-label">対応企業規模</span>
       </div>
     </div>
 
-    <!-- ===== 事例カード: data-proof-item ごと複製・差し替え可 =====
-         本番差し替え手順:
-           各 .case-placeholder 内の <div class="case-ph-box"> を
-           実際の事例テキスト・ロゴ画像に置換
-         推奨サイズ: 320×180px（各カード内画像）
-    ===== -->
+    <!-- ===== 事例カード: data-proof-item を複製して追加可 / 画像は <img src> を差し替え ===== -->
     <div class="proof-cases">
 
-      <!-- 事例カード 1 =====
-           現在: images/DSC09987.jpg（相談・対話シーン・モック用）
-           本番差し替え: <img src> を事例ビジュアルに変更
-      ===== -->
+      <!-- 事例カード 1 -->
       <div class="proof-case" data-proof-item="1">
         <img
           src="images/DSC09987.jpg"
-          alt="コンサルティング支援シーン"
+          alt="製造業・評価制度見直しの支援シーン"
           class="proof-case-img"
           loading="lazy"
         />
         <p class="proof-case-tag">製造業・80名規模</p>
-        <p class="proof-case-text">評価制度を再設計し、昇給基準の明文化と納得感向上を実現。<br><small>（仮テキスト・差し替え可）</small></p>
+        <p class="proof-case-text">評価制度と昇給基準を見直し、説明責任と社員の納得感向上を支援。制度と給与のつながりが整理されたことで、昇給面談の質も向上。</p>
       </div>
 
-      <!-- 事例カード 2 =====
-           現在: images/DSC00055.jpg（コンサルタント女性・モック用）
-           本番差し替え: <img src> を事例ビジュアルに変更
-      ===== -->
+      <!-- 事例カード 2 -->
       <div class="proof-case" data-proof-item="2">
         <img
           src="images/DSC00055.jpg"
-          alt="支援コンサルタント"
+          alt="IT企業・制度再設計の支援シーン"
           class="proof-case-img"
           loading="lazy"
         />
-        <p class="proof-case-tag">IT・50名規模</p>
-        <p class="proof-case-text">事業承継後の組織再設計として等級・評価・給与制度を一から構築。<br><small>（仮テキスト・差し替え可）</small></p>
+        <p class="proof-case-tag">IT企業・50名規模</p>
+        <p class="proof-case-text">事業承継後の組織再設計として、等級・評価・給与制度を再構築。経営者のビジョンを制度に落とし込み、運用定着までを支援。</p>
       </div>
 
-      <!-- 事例カード 3 =====
-           現在: images/DSC00069.jpg（笑顔の対話シーン・モック用）
-           本番差し替え: <img src> を事例ビジュアルに変更
-      ===== -->
+      <!-- 事例カード 3 -->
       <div class="proof-case" data-proof-item="3">
         <img
           src="images/DSC00069.jpg"
-          alt="ヒアリング・課題整理シーン"
+          alt="サービス業・制度運用見直しの支援シーン"
           class="proof-case-img"
           loading="lazy"
         />
         <p class="proof-case-tag">サービス業・120名規模</p>
-        <p class="proof-case-text">理念と評価を接続し、育成につながる仕組みを設計。<br><small>（仮テキスト・差し替え可）</small></p>
+        <p class="proof-case-text">理念と評価を接続し、育成につながる制度運用へ見直し。評価制度が人材育成と定着の仕組みとして機能する状態を構築。</p>
       </div>
 
     </div>
@@ -634,10 +626,10 @@
       <!-- ===== CTA見出し: 差し替えポイント ===== -->
       <h2 class="cta-headline">制度が機能しない原因を、<br>まずは整理しませんか？</h2>
       <!-- ===== CTA本文: 差し替えポイント ===== -->
-      <p class="cta-body">評価制度、給与制度、等級、理念浸透、育成。それぞれの制度や考え方がうまくつながらないままでは、どれだけ制度を整えても現場では機能しづらくなります。<br><br>まずは無料相談で、<strong>今の制度のどこにズレがあるのか</strong>、<strong>どこから見直すべきか</strong>を整理してください。</p>
+      <p class="cta-body">評価・給与・等級・理念・育成。それぞれがつながらないままでは、制度を整えても現場では機能しづらくなります。まずは無料相談で、<strong>今の制度のどこにズレがあるのか</strong>、<strong>どこから見直すべきか</strong>を整理してください。</p>
       <a href="#form" class="btn btn--primary btn--lg">無料相談を申し込む</a>
       <!-- ===== 安心感の補足: 差し替えポイント ===== -->
-      <p class="cta-reassurance">現状整理や方向性確認の場としてご利用いただけます。まだ制度見直しを正式決定していない段階でもご相談いただけます。</p>
+      <p class="cta-reassurance">現状整理の場としてご利用いただけます。制度見直しを正式決定していない段階でもご相談いただけます。</p>
     </div>
 
     <!-- ===== CTA画像 =====

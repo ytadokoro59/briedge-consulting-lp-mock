@@ -1505,6 +1505,42 @@ ul, ol { list-style: none; }
   .floating-cta {
     display: block; /* スマホは常時表示し、JS で制御 */
   }
+
+  /* ===== SP専用: Hero箇条書き絞り込み ===== */
+  .hero-pain-sp-hide {
+    display: none !important;
+  }
+
+  /* ===== SP専用: Hero画像高さ抑制 ===== */
+  .hero-image {
+    aspect-ratio: 16 / 9;  /* 4:3 → 16:9 に変更して縦を抑える */
+    min-height: unset;
+  }
+
+  /* ===== SP専用: Concept Diagram ラベル切り替え ===== */
+  .node-sub--pc { display: none; }
+  .node-sub--sp { display: block; }
+
+  /* ===== SP専用: 実績カードのテキスト余白 ===== */
+  .proof-case-tag {
+    padding: 14px 16px 0;
+  }
+  .proof-case-text {
+    padding: 6px 16px 16px;
+    font-size: var(--text-xs);
+    line-height: 1.7;
+  }
+
+  /* ===== SP専用: 比較図の結論文が埋もれないよう余白 ===== */
+  .comparison-result {
+    margin-top: 4px;
+  }
+
+  /* ===== SP専用: CTA本文フォントサイズ ===== */
+  .cta-body {
+    font-size: var(--text-xs);
+    line-height: 1.8;
+  }
 }
 
 @media (max-width: 480px) {
@@ -1512,6 +1548,9 @@ ul, ol { list-style: none; }
     grid-template-columns: 1fr;
   }
 }
+
+/* PC: SP用ラベルを非表示 */
+.node-sub--sp { display: none; }
 
 @media (min-width: 769px) {
   .floating-cta {
