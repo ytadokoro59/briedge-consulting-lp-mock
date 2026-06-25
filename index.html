@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="評価制度を作ったのに機能していない会社へ。理念・評価・給与・育成がつながらない状態を整理し、自社に合った制度見直しの方向性を無料相談でご提案します。" />
+  <!-- ===== ABテスト用: titleタグは差し替えやすいよう単純に記述 ===== -->
+  <title>評価制度の見直し相談｜ブライエッジ</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ==============================
+     Fixed Header
+============================== -->
+<header class="site-header">
+  <div class="header-inner">
+    <a href="#top" class="site-logo">
+      <!-- ネイビー版ロゴ（白背景ヘッダー用） -->
+      <img src="images/logo_h_navy.svg" alt="ブライエッジ" class="logo-img" width="160" height="18" />
+    </a>
+    <a href="#form" class="header-cta">無料相談を申し込む</a>
+  </div>
+</header>
+
+
+<!-- ==============================
+     Section 1: Hero / ファーストビュー
+     ABテスト対象: data-ab="hero" 配下のコピーを差し替えで検証
+============================== -->
+<section class="hero" id="top" data-ab="hero">
+  <div class="hero-inner container">
+
+    <!-- ===== Hero 左カラム: テキスト ===== -->
+    <div class="hero-text">
+      <!-- ===== ABテスト差し替えポイント: メインコピー ===== -->
+      <p class="hero-label">人事評価制度の見直し相談</p>
+      <h1 class="hero-headline">
+        評価制度を作ったのに、<br>機能していない会社へ。
+      </h1>
+      <!-- ===== ABテスト差し替えポイント: サブコピー ===== -->
+      <p class="hero-sub">
+        理念・評価・給与・育成がつながらない状態を整理し、<br>
+        <strong>納得感があり、運用される制度への見直し方</strong>を<br>無料相談でご提案します。
+      </p>
+
+      <!-- ===== 課題箇条書き: 差し替え・追加可 ===== -->
+      <ul class="hero-pain">
+        <li>昇給や給与の理由を、明確に説明しづらい</li>
+        <li>評価制度はあるが、現場では形骸化している</li>
+        <li>理念を掲げていても、日々の判断や行動に落ちていない</li>
+        <li>評価が人材育成や定着につながっていない</li>
+        <li>事業承継後、今の制度のままでよいか不安がある</li>
+      </ul>
+
+      <div class="hero-cta-wrap">
+        <!-- ===== CTAボタン: 文言差し替えポイント ===== -->
+        <a href="#form" class="btn btn--primary btn--lg">無料で相談する</a>
+        <!-- ===== 補足文: 差し替えポイント ===== -->
+        <p class="hero-note">対象：経営者・役員・人事責任者 ／ 企業規模 20〜200名程度</p>
+      </div>
+    </div>
+
+    <!-- ===== Hero 右カラム: メイン画像 =====
+         現在: images/hallway_1-1.jpg（ブライエッジオフィス空間・モック用）
+         本番差し替え: src を差し替えるだけで対応可
+         画像規格: object-fit: cover / 4:3比率 / 角丸10px
+    ===== -->
+    <div class="hero-image-col">
+      <img
+        src="images/hallway_1-1.jpg"
+        alt="ブライエッジのオフィス空間"
+        class="hero-image"
+        loading="eager"
+      />
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ==============================
+     Section 2: Pain Points / このようなお悩みはありませんか？
+============================== -->
+<section class="pain section-block" id="pain">
+  <div class="container">
+    <h2 class="section-title">このようなお悩みはありませんか？</h2>
+    <ul class="pain-list">
+      <li>評価制度を作ったものの、結局は上司や社長の感覚で運用されている</li>
+      <li>「なぜあの人がその給料なのか」と聞かれると、明確に説明しづらい</li>
+      <li>昇給・昇格の基準が曖昧で、社員の納得感が弱い</li>
+      <li>理念や経営方針が、日々の評価や行動に落とし込まれていない</li>
+      <li>評価制度が査定のためだけの仕組みになっている</li>
+      <li>管理職ごとに評価のばらつきがあり、現場に不公平感がある</li>
+      <li>制度を整えても、育成や定着につながっている実感がない</li>
+      <li>事業承継後、旧来の制度をどう見直すべきか分からない</li>
+    </ul>
+    <!-- ===== 締め文: 差し替えポイント ===== -->
+    <p class="pain-close">
+      制度が機能しない原因は、制度が「ない」ことではなく、<br>
+      <strong>「つながっていない」こと</strong>かもしれません。
+    </p>
+
+    <!-- ===== 分断 → 接続 概念図 (HTML/CSS実装) ===== -->
+    <div class="concept-diagram" role="img" aria-label="制度の分断状態と接続状態の比較図">
+
+      <!-- 左：分断状態 -->
+      <div class="diagram-state diagram-state--before">
+        <p class="diagram-state-title">
+          <span class="state-badge state-badge--before">よくある状態</span>
+          制度が分断している
+        </p>
+        <!-- ===== 左側ノード: テキスト差し替え可 ===== -->
+        <div class="disconnected-nodes">
+          <div class="diagram-node diagram-node--muted">
+            <span class="node-main">理念</span>
+            <span class="node-sub">言葉だけで終わる</span>
+          </div>
+          <div class="diagram-node diagram-node--muted node--shift">
+            <span class="node-main">評価</span>
+            <span class="node-sub">運用されない</span>
+          </div>
+          <div class="diagram-node diagram-node--muted">
+            <span class="node-main">給与</span>
+            <span class="node-sub">説明責任が弱い</span>
+          </div>
+          <div class="diagram-node diagram-node--muted node--shift">
+            <span class="node-main">育成</span>
+            <span class="node-sub">成長につながらない</span>
+          </div>
+        </div>
+        <p class="state-result state-result--before">制度はあるが、機能しない</p>
+      </div>
+
+      <!-- 中央：矢印（PC: →  SP: ↓） -->
+      <div class="diagram-arrow-col">
+        <div class="big-arrow-right" aria-hidden="true">
+          <svg width="52" height="52" viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="26" cy="26" r="25" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+            <path d="M14 26H38M38 26L28 16M38 26L28 36" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="big-arrow-down" aria-hidden="true">
+          <svg width="52" height="52" viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="26" cy="26" r="25" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+            <path d="M26 14V38M26 38L16 28M26 38L36 28" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <span class="arrow-label">ブライエッジの<br>制度設計支援</span>
+      </div>
+
+      <!-- 右：接続状態 -->
+      <div class="diagram-state diagram-state--after">
+        <p class="diagram-state-title">
+          <span class="state-badge state-badge--after">目指す状態</span>
+          理念・評価・給与・育成がつながっている
+        </p>
+        <!-- ===== 右側ノード: テキスト差し替え可 ===== -->
+        <div class="connected-nodes">
+          <div class="diagram-node diagram-node--accent">理念</div>
+          <div class="node-connector" aria-hidden="true">↓</div>
+          <div class="diagram-node diagram-node--accent">行動</div>
+          <div class="node-connector" aria-hidden="true">↓</div>
+          <div class="diagram-node diagram-node--accent">評価</div>
+          <div class="node-connector" aria-hidden="true">↓</div>
+          <div class="diagram-node diagram-node--accent">給与</div>
+          <div class="node-connector" aria-hidden="true">↓</div>
+          <div class="diagram-node diagram-node--accent">育成</div>
+        </div>
+        <!-- ===== 成果タグ: 差し替え・追加可 ===== -->
+        <div class="outcome-tags">
+          <span class="outcome-tag">社員の納得感</span>
+          <span class="outcome-tag">制度の運用定着</span>
+          <span class="outcome-tag">人材育成</span>
+          <span class="outcome-tag">離職防止</span>
+        </div>
+      </div>
+
+    </div>
+    <!-- ===== 補足文: 差し替えポイント ===== -->
+    <p class="diagram-footnote">ブライエッジは、評価制度単体ではなく、理念・行動・評価・給与・育成までつながる制度設計をご支援します。</p>
+  </div>
+</section>
+
+
+<!-- ==============================
+     Section 3: Benefits / 無料相談で整理できること
+============================== -->
+<section class="benefits section-block section-block--alt" id="benefits">
+  <div class="container">
+    <h2 class="section-title">無料相談で整理できること</h2>
+    <p class="section-lead">「何が問題か」「どこから見直すべきか」—— 売り込みではなく、<strong>現状整理の場</strong>としてご活用ください。</p>
+    <!-- ===== 相談内容リスト: 差し替え・追加可 ===== -->
+    <div class="benefit-grid">
+      <div class="benefit-card">
+        <span class="benefit-icon" aria-hidden="true">01</span>
+        <p>現在の評価制度が<strong>機能しない原因</strong>の整理</p>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-icon" aria-hidden="true">02</span>
+        <p>理念・行動・成果・給与が<strong>ずれているポイント</strong>の整理</p>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-icon" aria-hidden="true">03</span>
+        <p>昇給・昇格の<strong>説明責任を持てる</strong>制度設計の考え方</p>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-icon" aria-hidden="true">04</span>
+        <p>評価制度を<strong>育成・定着につなげる</strong>ための見直し方</p>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-icon" aria-hidden="true">05</span>
+        <p>等級・評価・給与制度を<strong>どう接続するか</strong></p>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-icon" aria-hidden="true">06</span>
+        <p>管理職運用の<strong>ばらつきを減らす</strong>ための考え方</p>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-icon" aria-hidden="true">07</span>
+        <p>事業承継後の<strong>制度再設計</strong>の進め方</p>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-icon" aria-hidden="true">08</span>
+        <p>自社に合った<strong>見直しの優先順位</strong>と進め方</p>
+      </div>
+    </div>
+
+    <!-- ===== 相談に向いている方の補足: 差し替えポイント ===== -->
+    <div class="benefit-note-block">
+      <p class="benefit-note-title">このような方に向いています</p>
+      <ul class="benefit-note-list">
+        <li>制度の必要性は感じているが、何から見直すべきか整理したい</li>
+        <li>一般論ではなく、自社の状況に合った方向性を知りたい</li>
+        <li>理念や経営方針を、評価や行動に落とし込みたい</li>
+        <li>制度を「査定」だけでなく「育成」につなげたい</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+<!-- ==============================
+     Section 4: Service / ブライエッジが支援できること
+============================== -->
+<section class="service section-block" id="service">
+  <div class="container">
+    <h2 class="section-title">ブライエッジが支援できること</h2>
+    <!-- ===== 支援内容アイコンカード: 差し替え・追加可 ===== -->
+    <div class="service-card-grid">
+      <div class="service-card">
+        <span class="service-card-icon" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="8" y1="9" x2="16" y2="9"/><line x1="8" y1="13" x2="14" y2="13"/></svg>
+        </span>
+        <span class="service-card-label">評価制度</span>
+        <span class="service-card-desc">人事評価制度の構築・改定</span>
+      </div>
+      <div class="service-card">
+        <span class="service-card-icon" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+        </span>
+        <span class="service-card-label">給与・賞与</span>
+        <span class="service-card-desc">給与・賞与制度の設計</span>
+      </div>
+      <div class="service-card">
+        <span class="service-card-icon" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h12M3 18h8"/></svg>
+        </span>
+        <span class="service-card-label">等級制度</span>
+        <span class="service-card-desc">等級制度の設計</span>
+      </div>
+      <div class="service-card">
+        <span class="service-card-icon" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 11 21 7 17 3"/><line x1="21" y1="7" x2="9" y2="7"/><polyline points="7 21 3 17 7 13"/><line x1="15" y1="17" x2="3" y2="17"/></svg>
+        </span>
+        <span class="service-card-label">昇給・昇格</span>
+        <span class="service-card-desc">昇給・昇格基準の設計</span>
+      </div>
+      <div class="service-card">
+        <span class="service-card-icon" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </span>
+        <span class="service-card-label">人材育成</span>
+        <span class="service-card-desc">人材育成制度の整備</span>
+      </div>
+      <div class="service-card">
+        <span class="service-card-icon" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+        </span>
+        <span class="service-card-label">運用支援</span>
+        <span class="service-card-desc">制度運用支援</span>
+      </div>
+      <div class="service-card">
+        <span class="service-card-icon" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+        </span>
+        <span class="service-card-label">評価者研修</span>
+        <span class="service-card-desc">評価者向け研修</span>
+      </div>
+      <div class="service-card">
+        <span class="service-card-icon" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 12l3 3 5-5"/></svg>
+        </span>
+        <span class="service-card-label">理念浸透</span>
+        <span class="service-card-desc">理念浸透と制度運用の接続支援</span>
+      </div>
+    </div>
+
+    <!-- ===== 循環フロー図 (HTML/CSS実装) ===== -->
+    <div class="cycle-section">
+      <p class="cycle-heading">理念を"言葉"で終わらせず、制度と運用で組織に根づかせる。</p>
+      <div class="cycle-diagram" role="img" aria-label="理念・行動・評価・給与・育成の循環フロー">
+        <!-- ===== 循環ノード: テキスト差し替え可 ===== -->
+        <div class="cycle-node cycle-node--primary">
+          <span class="cycle-num">1</span>
+          <span class="cycle-label">理念・<br>経営方針</span>
+        </div>
+        <div class="cycle-arrow-step" aria-hidden="true">→</div>
+        <div class="cycle-node">
+          <span class="cycle-num">2</span>
+          <span class="cycle-label">行動基準</span>
+        </div>
+        <div class="cycle-arrow-step" aria-hidden="true">→</div>
+        <div class="cycle-node">
+          <span class="cycle-num">3</span>
+          <span class="cycle-label">評価</span>
+        </div>
+        <div class="cycle-arrow-step" aria-hidden="true">→</div>
+        <div class="cycle-node">
+          <span class="cycle-num">4</span>
+          <span class="cycle-label">給与・<br>昇給・昇格</span>
+        </div>
+        <div class="cycle-arrow-step" aria-hidden="true">→</div>
+        <div class="cycle-node">
+          <span class="cycle-num">5</span>
+          <span class="cycle-label">育成・<br>振り返り</span>
+        </div>
+      </div>
+      <p class="cycle-return-label" aria-hidden="true">↺ この循環が組織を強くする</p>
+      <p class="cycle-footnote">理念・行動・評価・処遇・育成が循環してはじめて、制度は"機能する仕組み"になります。</p>
+    </div>
+
+    <!-- ===== 補足文: 差し替えポイント ===== -->
+    <p class="service-note">
+      評価制度・給与制度・等級・育成・理念浸透を、それぞれ単体で整えるのではなく、<br>
+      <strong>つながった一つの制度</strong>として設計することを重視しています。
+    </p>
+  </div>
+</section>
+
+
+<!-- ==============================
+     Section 5: Strength / ブライエッジの考え方・強み
+============================== -->
+<section class="strength section-block section-block--alt" id="strength">
+  <div class="container">
+    <!-- ===== 見出し: ABテスト・差し替えポイント ===== -->
+    <h2 class="section-title">制度を作って終わりにしない。<br>運用まで見据えて設計する。</h2>
+
+    <!-- ===== 比較図: よくある制度導入 vs ブライエッジ (HTML/CSS実装) ===== -->
+    <div class="strength-comparison" role="img" aria-label="一般的な制度導入とブライエッジの制度設計の比較">
+
+      <!-- 左：よくある制度導入 -->
+      <div class="comparison-card comparison-card--before">
+        <p class="comparison-card-title">
+          <span class="state-badge state-badge--before">よくある制度導入</span>
+        </p>
+        <!-- ===== 左側リスト: テキスト差し替え可 ===== -->
+        <ul class="comparison-list comparison-list--before">
+          <li>評価表だけを整備</li>
+          <li>査定のためだけに運用</li>
+          <li>理念とつながっていない</li>
+          <li>給与との連動が弱い</li>
+          <li>現場に定着しない</li>
+        </ul>
+        <p class="comparison-result comparison-result--before">制度はあるが、機能しない</p>
+      </div>
+
+      <!-- 比較区切り -->
+      <div class="comparison-vs" aria-hidden="true">VS</div>
+
+      <!-- 右：ブライエッジの制度設計 -->
+      <div class="comparison-card comparison-card--after">
+        <p class="comparison-card-title">
+          <span class="state-badge state-badge--after">ブライエッジの制度設計</span>
+        </p>
+        <!-- ===== 右側リスト: テキスト差し替え可 ===== -->
+        <ul class="comparison-list comparison-list--after">
+          <li>経営の考え方を整理</li>
+          <li>理念を行動基準に落とし込む</li>
+          <li>評価・給与・等級を接続</li>
+          <li>育成につながる運用設計</li>
+          <li>現場に定着する仕組みづくり</li>
+        </ul>
+        <p class="comparison-result comparison-result--after">納得感があり、運用される制度へ</p>
+      </div>
+
+    </div>
+    <!-- ===== 補足文: 差し替えポイント ===== -->
+    <p class="diagram-footnote" style="margin-bottom: 48px;">テンプレートを当てはめるのではなく、企業ごとのフェーズや課題に合わせて制度を設計します。</p>
+
+    <div class="strength-grid">
+      <!-- ===== 強みカード: 差し替え・追加可 ===== -->
+      <div class="strength-card">
+        <h3>テンプレートを当てはめない</h3>
+        <p>一般的な型を導入するのではなく、その会社ならではの事情と文化を丁寧に読み解いたうえで制度を設計します。</p>
+      </div>
+      <div class="strength-card">
+        <h3>経営者のビジョンを制度に落とし込む</h3>
+        <p>理念・行動・成果・給与を一本の線でつなげる設計を行います。経営者が伝えたいことが、制度を通じて社員に届く仕組みをつくります。</p>
+      </div>
+      <div class="strength-card">
+        <h3>査定ツールではなく、納得感の仕組みとして</h3>
+        <p>評価制度を「点数をつける道具」ではなく、社員が納得して成長できる環境づくりのための仕組みとして位置づけます。</p>
+      </div>
+      <div class="strength-card">
+        <h3>育成・定着まで視野に入れた設計</h3>
+        <p>制度を整えることがゴールではありません。その制度が運用され、人が育ち、会社が強くなる状態を目指します。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ==============================
+     Section 6: Target / こんな企業様におすすめ
+============================== -->
+<section class="target section-block" id="target">
+  <div class="container">
+    <h2 class="section-title">こんな状況に当てはまる方へ</h2>
+    <p class="section-lead">以下に1つでも当てはまる場合、無料相談が現状整理の入口になります。</p>
+    <!-- ===== 対象リスト: 差し替え・追加可 ===== -->
+    <ul class="target-list">
+      <li>社員数20〜200名規模で、制度の見直しや再設計を検討している</li>
+      <li>経営者・役員・人事責任者として、制度の形骸化や運用のばらつきを感じている</li>
+      <li>評価制度はあるが、現場での運用・浸透に課題がある</li>
+      <li>給与や昇給の基準を、社員に明確に説明できる状態にしたい</li>
+      <li>理念や経営方針を、日々の行動や評価に落とし込みたい</li>
+      <li>評価制度を査定だけでなく、人材育成や定着にもつなげたい</li>
+      <li>事業承継後の組織づくりとして、制度の再設計を進めたい</li>
+    </ul>
+  </div>
+</section>
+
+
+<!-- ==============================
+     Section 7: Proof / 実績・信頼訴求
+     ※ あとで事例差し替えしやすい構造。data-proof-item を複製して追加
+============================== -->
+<section class="proof section-block section-block--alt" id="proof">
+  <div class="container">
+    <!-- ===== 実績見出し: 差し替えポイント ===== -->
+    <h2 class="section-title">50事例超の制度構築実績</h2>
+    <p class="section-lead">さまざまなフェーズの企業に制度構築・見直しを支援してきました。</p>
+
+    <div class="proof-stats">
+      <!-- ===== 実績数値: 差し替えポイント ===== -->
+      <div class="proof-stat">
+        <span class="proof-num">50<small>社以上</small></span>
+        <span class="proof-label">支援実績</span>
+      </div>
+      <div class="proof-stat">
+        <span class="proof-num">10<small>年以上</small></span>
+        <span class="proof-label">人事制度支援の経験</span>
+      </div>
+      <div class="proof-stat">
+        <span class="proof-num">20〜<small>名〜</small></span>
+        <span class="proof-label">対応企業規模</span>
+      </div>
+    </div>
+
+    <!-- ===== 事例カード: data-proof-item ごと複製・差し替え可 =====
+         本番差し替え手順:
+           各 .case-placeholder 内の <div class="case-ph-box"> を
+           実際の事例テキスト・ロゴ画像に置換
+         推奨サイズ: 320×180px（各カード内画像）
+    ===== -->
+    <div class="proof-cases">
+
+      <!-- 事例カード 1 =====
+           現在: images/DSC09987.jpg（相談・対話シーン・モック用）
+           本番差し替え: <img src> を事例ビジュアルに変更
+      ===== -->
+      <div class="proof-case" data-proof-item="1">
+        <img
+          src="images/DSC09987.jpg"
+          alt="コンサルティング支援シーン"
+          class="proof-case-img"
+          loading="lazy"
+        />
+        <p class="proof-case-tag">製造業・80名規模</p>
+        <p class="proof-case-text">評価制度を再設計し、昇給基準の明文化と納得感向上を実現。<br><small>（仮テキスト・差し替え可）</small></p>
+      </div>
+
+      <!-- 事例カード 2 =====
+           現在: images/DSC00055.jpg（コンサルタント女性・モック用）
+           本番差し替え: <img src> を事例ビジュアルに変更
+      ===== -->
+      <div class="proof-case" data-proof-item="2">
+        <img
+          src="images/DSC00055.jpg"
+          alt="支援コンサルタント"
+          class="proof-case-img"
+          loading="lazy"
+        />
+        <p class="proof-case-tag">IT・50名規模</p>
+        <p class="proof-case-text">事業承継後の組織再設計として等級・評価・給与制度を一から構築。<br><small>（仮テキスト・差し替え可）</small></p>
+      </div>
+
+      <!-- 事例カード 3 =====
+           現在: images/DSC00069.jpg（笑顔の対話シーン・モック用）
+           本番差し替え: <img src> を事例ビジュアルに変更
+      ===== -->
+      <div class="proof-case" data-proof-item="3">
+        <img
+          src="images/DSC00069.jpg"
+          alt="ヒアリング・課題整理シーン"
+          class="proof-case-img"
+          loading="lazy"
+        />
+        <p class="proof-case-tag">サービス業・120名規模</p>
+        <p class="proof-case-text">理念と評価を接続し、育成につながる仕組みを設計。<br><small>（仮テキスト・差し替え可）</small></p>
+      </div>
+
+    </div>
+
+    <p class="proof-note">ベンチャーから上場企業まで、企業ごとにカスタマイズしながら設計しています。</p>
+  </div>
+</section>
+
+
+<!-- ==============================
+     Section 8: Flow / ご相談の流れ
+============================== -->
+<section class="flow section-block" id="flow">
+  <div class="container">
+    <h2 class="section-title">ご相談の流れ</h2>
+    <!-- ===== フロー: 差し替え・ステップ追加可 ===== -->
+    <ol class="flow-steps">
+      <li class="flow-step">
+        <div class="flow-icon-wrap">
+          <span class="flow-num">01</span>
+          <span class="flow-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+          </span>
+        </div>
+        <div class="flow-body">
+          <h3>フォームから申込</h3>
+          <p>このページ下部のフォームに必要事項をご入力ください。</p>
+        </div>
+      </li>
+      <li class="flow-step">
+        <div class="flow-icon-wrap">
+          <span class="flow-num">02</span>
+          <span class="flow-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          </span>
+        </div>
+        <div class="flow-body">
+          <h3>日程調整</h3>
+          <p>担当者よりご連絡し、ご都合に合わせて日程を調整します。</p>
+        </div>
+      </li>
+      <li class="flow-step">
+        <div class="flow-icon-wrap">
+          <span class="flow-num">03</span>
+          <span class="flow-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </span>
+        </div>
+        <div class="flow-body">
+          <h3>無料相談（約60分）</h3>
+          <p>現状のヒアリングと課題整理を行います。オンライン・対面どちらも対応可能です。</p>
+        </div>
+      </li>
+      <li class="flow-step">
+        <div class="flow-icon-wrap">
+          <span class="flow-num">04</span>
+          <span class="flow-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+          </span>
+        </div>
+        <div class="flow-body">
+          <h3>必要に応じてご提案</h3>
+          <p>相談内容をもとに、貴社に合った支援の方向性をご提案します。ご契約は任意です。</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+
+<!-- ==============================
+     Section 9: FAQ / よくある質問
+============================== -->
+<section class="faq section-block section-block--alt" id="faq">
+  <div class="container">
+    <h2 class="section-title">よくある質問</h2>
+    <!-- ===== FAQ: data-faq-item ごと複製して追加可 ===== -->
+    <dl class="faq-list">
+      <div class="faq-item" data-faq-item="1">
+        <dt class="faq-q">相談したら必ず契約になりますか？</dt>
+        <dd class="faq-a">いいえ。無料相談はあくまで現状整理と方向性のご提案です。ご契約はご検討いただいたうえで、ご希望の場合のみとなります。</dd>
+      </div>
+      <div class="faq-item" data-faq-item="2">
+        <dt class="faq-q">まだ制度見直しを正式に決めていない段階でも相談できますか？</dt>
+        <dd class="faq-a">はい、ぜひご相談ください。「何が問題かわからない」「どこから手をつければよいか」という段階からお話を伺います。</dd>
+      </div>
+      <div class="faq-item" data-faq-item="3">
+        <dt class="faq-q">どのような立場の人が相談すべきですか？</dt>
+        <dd class="faq-a">経営者・役員・人事責任者の方を主な対象としています。制度の方向性や意思決定に関わる立場の方にご参加いただくと、より具体的なお話ができます。</dd>
+      </div>
+      <div class="faq-item" data-faq-item="4">
+        <dt class="faq-q">オンライン相談ですか？</dt>
+        <dd class="faq-a">オンライン（Zoom等）・対面どちらも対応しております。お申込み後の日程調整の際にご希望をお伝えください。</dd>
+      </div>
+    </dl>
+  </div>
+</section>
+
+
+<!-- ==============================
+     Section 10: CTA before Form
+============================== -->
+<section class="pre-form-cta section-block" id="pre-form-cta">
+  <div class="container pre-form-cta-inner">
+
+    <!-- ===== CTA テキスト ===== -->
+    <div class="cta-text-col">
+      <!-- ===== CTA見出し: 差し替えポイント ===== -->
+      <h2 class="cta-headline">制度が機能しない原因を、<br>まずは整理しませんか？</h2>
+      <!-- ===== CTA本文: 差し替えポイント ===== -->
+      <p class="cta-body">評価制度、給与制度、等級、理念浸透、育成。それぞれの制度や考え方がうまくつながらないままでは、どれだけ制度を整えても現場では機能しづらくなります。<br><br>まずは無料相談で、<strong>今の制度のどこにズレがあるのか</strong>、<strong>どこから見直すべきか</strong>を整理してください。</p>
+      <a href="#form" class="btn btn--primary btn--lg">無料相談を申し込む</a>
+      <!-- ===== 安心感の補足: 差し替えポイント ===== -->
+      <p class="cta-reassurance">現状整理や方向性確認の場としてご利用いただけます。まだ制度見直しを正式決定していない段階でもご相談いただけます。</p>
+    </div>
+
+    <!-- ===== CTA画像 =====
+         現在: images/matsushimasan_2-1.jpg（担当者・相談感・モック用）
+         本番差し替え: <img src> を変更するだけで対応可
+         画像規格: object-fit: cover / 3:2比率 / 角丸10px
+    ===== -->
+    <div class="cta-image-col">
+      <img
+        src="images/matsushimasan_2-1.jpg"
+        alt="ブライエッジ担当コンサルタント"
+        class="cta-image"
+        loading="lazy"
+      />
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ==============================
+     Section 11: Form / お問い合わせフォーム
+     ※ フォームは仮実装。後からフォームサービス（HubSpot・Formrunなど）に差し替えやすいよう
+       form タグを id="contact-form" で括っています。
+============================== -->
+<section class="form-section section-block" id="form">
+  <div class="container container--narrow">
+    <h2 class="section-title">無料相談のお申し込み</h2>
+    <p class="section-lead">制度見直しや運用課題について、現状整理をご希望の方はこちらからお申し込みください。フォームに入力いただくと、担当者より2営業日以内にご連絡いたします。</p>
+
+    <!-- ===== フォーム差し替えポイント: id="contact-form" ブロックをサービスのembed codeに置換 ===== -->
+    <form id="contact-form" class="contact-form" action="#" method="post" novalidate>
+      <div class="form-row">
+        <label class="form-label" for="company">会社名 <span class="required">必須</span></label>
+        <input class="form-input" type="text" id="company" name="company" placeholder="株式会社〇〇" required />
+      </div>
+      <div class="form-row">
+        <label class="form-label" for="name">お名前 <span class="required">必須</span></label>
+        <input class="form-input" type="text" id="name" name="name" placeholder="山田 太郎" required />
+      </div>
+      <div class="form-row">
+        <label class="form-label" for="position">役職 <span class="required">必須</span></label>
+        <input class="form-input" type="text" id="position" name="position" placeholder="代表取締役・人事部長 など" required />
+      </div>
+      <div class="form-row">
+        <label class="form-label" for="email">メールアドレス <span class="required">必須</span></label>
+        <input class="form-input" type="email" id="email" name="email" placeholder="example@company.co.jp" required />
+      </div>
+      <div class="form-row">
+        <label class="form-label" for="phone">電話番号</label>
+        <input class="form-input" type="tel" id="phone" name="phone" placeholder="03-0000-0000" />
+      </div>
+      <div class="form-row">
+        <label class="form-label" for="size">従業員規模 <span class="required">必須</span></label>
+        <select class="form-input form-select" id="size" name="size" required>
+          <option value="">選択してください</option>
+          <option value="20-49">20〜49名</option>
+          <option value="50-99">50〜99名</option>
+          <option value="100-199">100〜199名</option>
+          <option value="200+">200名以上</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <label class="form-label" for="concern">現在のお悩み</label>
+        <textarea class="form-input form-textarea" id="concern" name="concern" rows="6" placeholder="例）評価制度を導入したが現場で運用されていない／昇給・昇格の基準を整理したい／理念を制度に落とし込みたい／事業承継後の組織づくりを進めたい　など、現在感じている課題を自由にお書きください。"></textarea>
+      </div>
+      <div class="form-row">
+        <label class="form-label" for="preferred-date">ご希望の相談日時</label>
+        <input class="form-input" type="text" id="preferred-date" name="preferred_date" placeholder="例：平日10〜17時、〇月〇〇日以降 など" />
+      </div>
+
+      <!-- ===== 送信ボタン: 文言差し替えポイント ===== -->
+      <div class="form-submit">
+        <button type="submit" class="btn btn--primary btn--lg btn--full">上記の内容で送信する</button>
+        <p class="form-privacy">送信後、担当者より2営業日以内にご連絡いたします。<br>
+          <a href="#" class="link">プライバシーポリシー</a>に同意のうえ送信してください。</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+
+<!-- ==============================
+     Footer
+============================== -->
+<footer class="site-footer">
+  <div class="container">
+    <!-- ===== 会社情報: 差し替えポイント ===== -->
+    <div class="footer-logo">
+      <!-- 白版ロゴ（紺背景フッター用） -->
+      <img src="images/logo_h_white.svg" alt="ブライエッジ" class="logo-img" width="180" height="20" />
+    </div>
+    <p class="footer-copy">© 2024 BrightEdge. All rights reserved.</p>
+  </div>
+</footer>
+
+
+<!-- ==============================
+     Floating CTA (スマホ追従ボタン)
+============================== -->
+<div class="floating-cta" id="floating-cta" aria-hidden="true">
+  <a href="#form" class="btn btn--primary btn--lg btn--full">無料相談を申し込む</a>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
